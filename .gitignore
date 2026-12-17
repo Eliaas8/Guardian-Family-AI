@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.log
+evidencias/
+*.twbr
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+~$*
+*.tmp
+*.bak
+*.zip

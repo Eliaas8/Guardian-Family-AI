@@ -1,0 +1,630 @@
+{
+  "info": {
+    "name": "Guardian Family AI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://127.0.0.1:5000"
+    },
+    {
+      "key": "token",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Acceso rechazado",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/equipos",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer invalido"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 401\",()=>pm.response.to.have.status(401));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.error)).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Equipos",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/equipos",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(Array.isArray(r) && (!r.length || \"perfil_id\" in r[0]))).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reglas",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/reglas",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(Array.isArray(r) && (!r.length || \"categoria\" in r[0]))).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Eventos",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/eventos",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(Array.isArray(r) && (!r.length || \"dominio\" in r[0]))).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Resumen",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/resumen",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(Array.isArray(r) && (!r.length || \"eventos\" in r[0]))).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Crear temporal",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/reglas",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"perfil_id\": 2, \"categoria\": \"adultos\", \"riesgo\": \"medio\", \"accion\": \"advertir\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\",()=>pm.response.to.have.status(201));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.id>0 && r.accion===\"advertir\")).to.be.true);",
+              "if(pm.response.code===201) pm.variables.set(\"regla\",r.id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Repetir",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/reglas",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"perfil_id\": 2, \"categoria\": \"adultos\", \"riesgo\": \"medio\", \"accion\": \"advertir\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 409\",()=>pm.response.to.have.status(409));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.error)).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Leer temporal",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/reglas/{{regla}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.categoria===\"adultos\")).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Modificar",
+      "request": {
+        "method": "PUT",
+        "url": "{{base}}/api/reglas/{{regla}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"perfil_id\": 2, \"categoria\": \"adultos\", \"riesgo\": \"medio\", \"accion\": \"bloquear\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.accion===\"bloquear\")).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Probar regla",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/eventos",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"perfil_id\": 2, \"dominio\": \"adultos.test\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\",()=>pm.response.to.have.status(201));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.accion===\"bloquear\" && r.id>0)).to.be.true);",
+              "if(pm.response.code===201) pm.variables.set(\"evento\",r.id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ver pendiente",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/alertas",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.some(a=>a.id==pm.variables.get(\"evento\")))).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Atender",
+      "request": {
+        "method": "PUT",
+        "url": "{{base}}/api/alertas/{{evento}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.estado===\"atendida\")).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Confirmar atención",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/alertas",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(!r.some(a=>a.id==pm.variables.get(\"evento\")))).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Eliminar temporal",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base}}/api/reglas/{{regla}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.eliminada==pm.variables.get(\"regla\"))).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Confirmar eliminación",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/reglas/{{regla}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 404\",()=>pm.response.to.have.status(404));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.error)).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Nivel incorrecto",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/reglas",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"perfil_id\": 2, \"categoria\": \"adultos\", \"riesgo\": \"extremo\", \"accion\": \"advertir\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\",()=>pm.response.to.have.status(400));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.error)).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Seguro",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/eventos",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"perfil_id\": 1, \"dominio\": \"escuela.test\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.guardado===false)).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fuera del catálogo",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/eventos",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"perfil_id\": 1, \"dominio\": \"otro.test\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\",()=>pm.response.to.have.status(400));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.error)).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Perfil inexistente",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/eventos",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"perfil_id\": 999, \"dominio\": \"casino.test\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\",()=>pm.response.to.have.status(400));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.error)).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sin alerta",
+      "request": {
+        "method": "PUT",
+        "url": "{{base}}/api/alertas/99999999",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 404\",()=>pm.response.to.have.status(404));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.error)).to.be.true);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Método incorrecto",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base}}/api/equipos",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 405\",()=>pm.response.to.have.status(405));",
+              "const r=pm.response.json();",
+              "pm.test(\"Contenido JSON\",()=>pm.expect(Boolean(r.error)).to.be.true);"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

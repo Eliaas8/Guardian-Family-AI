@@ -1,0 +1,19 @@
+digraph Guardian {
+graph [rankdir=TB,bgcolor="white",nodesep=0.5,ranksep=0.52,pad=.1]
+node [shape=box,style="filled,rounded",fontname="Liberation Sans",fontsize=14,color="#215893",fillcolor="#F2F7FE",margin="0.16,0.1"]
+edge [fontname="Liberation Sans",fontsize=12,color="#225999"]
+t [label="tutores\n──────────\nPK id\lnombre\lcorreo (único)"]
+q [label="equipos\n──────────\nPK id\lFK tutor_id\lnombre"]
+p [label="perfiles\n──────────\nPK id\lFK equipo_id\lnombre\ltipo"]
+r [label="reglas\n──────────\nPK id\lFK perfil_id\lcategoria\lriesgo\laccion"]
+e [label="eventos\n──────────\nPK id\lFK perfil_id\ldominio\lfecha\lcategoria\lriesgo\laccion\lorigen"]
+a [label="alertas\n──────────\nPK y FK evento_id\latendida (fecha opcional)"]
+{rank=same;t;q;p}
+{rank=same;r;e;a}
+t->q[label=" 1 a 0..N "]
+q->p[label=" 1 a 0..N "]
+p->r[label=" 1 a 0..N "]
+p->e[label=" 1 a 0..N "]
+e->a[label=" 1 a 0..1 "]
+r->e[style=invis]
+}

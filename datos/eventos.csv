@@ -1,0 +1,11 @@
+perfil_id,dominio,fecha
+1, APUESTAS.TEST ,16/12/2026 09:15
+1,apuestas.test,2026-12-16 09:15:00
+2,Premio.test,16/12/2026 09:20
+2,banco-falso.test,2026-12-16 10:10:00
+1,adultos.test,16/12/2026 11:00
+2,escuela.test,16/12/2026 11:05
+99,premio.test,16/12/2026 12:00
+1,casino.test,31/02/2026 08:00
+1,,16/12/2026 09:00
+2,clave.test,16/12/2026 15:20

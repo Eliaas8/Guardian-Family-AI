@@ -1,0 +1,1301 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='7c580530b05b5db72017e06622853e23a8e019936ecaee437e77fdd71e520b66' _.fcp.WorkbookFingerprinting.true...creator-author-id='7c580530b05b5db72017e06622853e23a8e019936ecaee437e77fdd71e520b66' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='8bc5424b9b47d1c26d1d55c64f3b12825da28f3152daac31fbac36dfb7fba9e3' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='8bc5424b9b47d1c26d1d55c64f3b12825da28f3152daac31fbac36dfb7fba9e3' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='v_tablero (guardian)' inline='true' name='federated.1pt101f0if1vqh185q3h30j6063q' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='127.0.0.1' name='mariadb.1m0hzo70v48ahy174r2ib168rjpv'>
+            <connection class='mariadb' dbname='guardian' one-time-sql='' port='3307' server='127.0.0.1' source-charset='' username='lector' usesPrivateConnect='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='mariadb.1m0hzo70v48ahy174r2ib168rjpv' name='v_tablero' table='[v_tablero]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>dia</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[dia]</local-name>
+            <parent-name>[v_tablero]</parent-name>
+            <remote-alias>dia</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_TYPE_DATE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_TYPE_DATE&quot;</attribute>
+            </attributes>
+            <object-id>[v_tablero_1E940E5F23094B308D5711CD2CD21117]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>equipo</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[equipo]</local-name>
+            <parent-name>[v_tablero]</parent-name>
+            <remote-alias>equipo</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>60</width>
+            <contains-null>false</contains-null>
+            <collation charset='296' flag='1' name='LROOT_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[v_tablero_1E940E5F23094B308D5711CD2CD21117]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>categoria</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[categoria]</local-name>
+            <parent-name>[v_tablero]</parent-name>
+            <remote-alias>categoria</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>8</width>
+            <contains-null>false</contains-null>
+            <padded-semantics>true</padded-semantics>
+            <collation charset='296' flag='1' name='LROOT_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_CHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+            </attributes>
+            <object-id>[v_tablero_1E940E5F23094B308D5711CD2CD21117]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>riesgo</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[riesgo]</local-name>
+            <parent-name>[v_tablero]</parent-name>
+            <remote-alias>riesgo</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>5</width>
+            <contains-null>false</contains-null>
+            <padded-semantics>true</padded-semantics>
+            <collation charset='296' flag='1' name='LROOT_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_CHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+            </attributes>
+            <object-id>[v_tablero_1E940E5F23094B308D5711CD2CD21117]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total]</local-name>
+            <parent-name>[v_tablero]</parent-name>
+            <remote-alias>total</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>false</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[v_tablero_1E940E5F23094B308D5711CD2CD21117]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>bloqueos</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[bloqueos]</local-name>
+            <parent-name>[v_tablero]</parent-name>
+            <remote-alias>bloqueos</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>23</precision>
+            <scale>0</scale>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DECIMAL&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_NUMERIC&quot;</attribute>
+            </attributes>
+            <object-id>[v_tablero_1E940E5F23094B308D5711CD2CD21117]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pendientes</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[pendientes]</local-name>
+            <parent-name>[v_tablero]</parent-name>
+            <remote-alias>pendientes</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>23</precision>
+            <scale>0</scale>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DECIMAL&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_NUMERIC&quot;</attribute>
+            </attributes>
+            <object-id>[v_tablero_1E940E5F23094B308D5711CD2CD21117]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='v_tablero' datatype='table' name='[__tableau_internal_object_id__].[v_tablero_1E940E5F23094B308D5711CD2CD21117]' role='measure' type='quantitative' />
+      <column datatype='real' default-format='n#,##0;-#,##0' name='[bloqueos]' role='measure' type='quantitative' />
+      <column caption='Categoria' datatype='string' name='[categoria]' role='dimension' type='nominal' />
+      <column caption='Dia' datatype='date' name='[dia]' role='dimension' type='ordinal' />
+      <column caption='Equipo' datatype='string' name='[equipo]' role='dimension' type='nominal' />
+      <column caption='Pendientes' datatype='real' default-format='n#,##0;-#,##0' name='[pendientes]' role='measure' type='quantitative' />
+      <column caption='Riesgo' datatype='string' name='[riesgo]' role='dimension' type='nominal' />
+      <column caption='Total' datatype='integer' name='[total]' role='measure' type='quantitative' />
+      <column-instance column='[riesgo]' derivation='None' name='[none:riesgo:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:riesgo:nk]' type='palette'>
+            <map to='#c63c49'>
+              <bucket>&quot;alto&quot;</bucket>
+            </map>
+            <map to='#f2a334'>
+              <bucket>&quot;medio&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Panamá&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='v_tablero' id='v_tablero_1E940E5F23094B308D5711CD2CD21117'>
+            <properties context=''>
+              <relation connection='mariadb.1m0hzo70v48ahy174r2ib168rjpv' name='v_tablero' table='[v_tablero]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Alertas pendientes'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='12'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='12'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='12'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='v_tablero (guardian)' name='federated.1pt101f0if1vqh185q3h30j6063q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pt101f0if1vqh185q3h30j6063q'>
+            <column caption='Pendientes' datatype='real' default-format='n#,##0;-#,##0' name='[pendientes]' role='measure' type='quantitative' />
+            <column-instance column='[pendientes]' derivation='Sum' name='[sum:pendientes:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.1pt101f0if1vqh185q3h30j6063q].[sum:pendientes:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontcolor='#ac461c' fontname='Arial' fontsize='30'>&lt;</run>
+                <run bold='true' fontalignment='1' fontcolor='#ac461c' fontname='Arial' fontsize='30'>[federated.1pt101f0if1vqh185q3h30j6063q].[sum:pendientes:qk]</run>
+                <run bold='true' fontalignment='1' fontcolor='#ac461c' fontname='Arial' fontsize='30'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='left' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{45DB7C27-6845-468E-A19C-18FEC442F016}' />
+    </worksheet>
+    <worksheet name='Alertas pendientes por riesgo'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='v_tablero (guardian)' name='federated.1pt101f0if1vqh185q3h30j6063q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pt101f0if1vqh185q3h30j6063q'>
+            <column-instance column='[riesgo]' derivation='None' name='[none:riesgo:nk]' pivot='key' type='nominal' />
+            <column caption='Pendientes' datatype='real' default-format='n#,##0;-#,##0' name='[pendientes]' role='measure' type='quantitative' />
+            <column caption='Riesgo' datatype='string' name='[riesgo]' role='dimension' type='nominal' />
+            <column-instance column='[pendientes]' derivation='Sum' name='[sum:pendientes:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.1pt101f0if1vqh185q3h30j6063q].[none:riesgo:nk]' />
+              <wedge-size column='[federated.1pt101f0if1vqh185q3h30j6063q].[sum:pendientes:qk]' />
+              <text column='[federated.1pt101f0if1vqh185q3h30j6063q].[none:riesgo:nk]' />
+              <text column='[federated.1pt101f0if1vqh185q3h30j6063q].[sum:pendientes:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{D4220044-B7B9-40D4-BAA9-FB8B5285828E}' />
+    </worksheet>
+    <worksheet name='Bloqueos por equipo'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='v_tablero (guardian)' name='federated.1pt101f0if1vqh185q3h30j6063q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pt101f0if1vqh185q3h30j6063q'>
+            <column datatype='real' default-format='n#,##0;-#,##0' name='[bloqueos]' role='measure' type='quantitative' />
+            <column caption='Equipo' datatype='string' name='[equipo]' role='dimension' type='nominal' />
+            <column-instance column='[equipo]' derivation='None' name='[none:equipo:nk]' pivot='key' type='nominal' />
+            <column-instance column='[bloqueos]' derivation='Sum' name='[sum:bloqueos:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1pt101f0if1vqh185q3h30j6063q].[none:equipo:nk]' />
+              <text column='[federated.1pt101f0if1vqh185q3h30j6063q].[sum:bloqueos:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1pt101f0if1vqh185q3h30j6063q].[sum:bloqueos:qk]</rows>
+        <cols>[federated.1pt101f0if1vqh185q3h30j6063q].[none:equipo:nk]</cols>
+      </table>
+      <simple-id uuid='{CCFE0181-04DE-4F3F-83F6-2B379DBC720A}' />
+    </worksheet>
+    <worksheet name='Eventos por categoría'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='v_tablero (guardian)' name='federated.1pt101f0if1vqh185q3h30j6063q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pt101f0if1vqh185q3h30j6063q'>
+            <column caption='Categoria' datatype='string' name='[categoria]' role='dimension' type='nominal' />
+            <column-instance column='[categoria]' derivation='None' name='[none:categoria:nk]' pivot='key' type='nominal' />
+            <column-instance column='[total]' derivation='Sum' name='[sum:total:qk]' pivot='key' type='quantitative' />
+            <column caption='Total' datatype='integer' name='[total]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.1pt101f0if1vqh185q3h30j6063q].[sum:total:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#175bb1' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='has-stroke' value='false' />
+                <format attr='stroke-color' value='#4e79a7' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1pt101f0if1vqh185q3h30j6063q].[none:categoria:nk]</rows>
+        <cols>[federated.1pt101f0if1vqh185q3h30j6063q].[sum:total:qk]</cols>
+      </table>
+      <simple-id uuid='{E81B010C-1C0B-43C6-A8EB-15D4C111ABA5}' />
+    </worksheet>
+    <worksheet name='Eventos por fecha'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='13'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='v_tablero (guardian)' name='federated.1pt101f0if1vqh185q3h30j6063q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pt101f0if1vqh185q3h30j6063q'>
+            <column caption='Dia' datatype='date' name='[dia]' role='dimension' type='ordinal' />
+            <column-instance column='[dia]' derivation='None' name='[none:dia:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total]' derivation='Sum' name='[sum:total:qk]' pivot='key' type='quantitative' />
+            <column caption='Total' datatype='integer' name='[total]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <text column='[federated.1pt101f0if1vqh185q3h30j6063q].[sum:total:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#175bb1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1pt101f0if1vqh185q3h30j6063q].[sum:total:qk]</rows>
+        <cols>[federated.1pt101f0if1vqh185q3h30j6063q].[none:dia:qk]</cols>
+      </table>
+      <simple-id uuid='{037F2A7B-B6EC-4410-ABB7-EE2316BD00A9}' />
+    </worksheet>
+    <worksheet name='Páginas bloqueadas'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='12'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='12'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='12'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='v_tablero (guardian)' name='federated.1pt101f0if1vqh185q3h30j6063q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pt101f0if1vqh185q3h30j6063q'>
+            <column datatype='real' default-format='n#,##0;-#,##0' name='[bloqueos]' role='measure' type='quantitative' />
+            <column-instance column='[bloqueos]' derivation='Sum' name='[sum:bloqueos:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.1pt101f0if1vqh185q3h30j6063q].[sum:bloqueos:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontcolor='#007985' fontname='Arial' fontsize='30'>&lt;</run>
+                <run bold='true' fontalignment='1' fontcolor='#007985' fontname='Arial' fontsize='30'>[federated.1pt101f0if1vqh185q3h30j6063q].[sum:bloqueos:qk]</run>
+                <run bold='true' fontalignment='1' fontcolor='#007985' fontname='Arial' fontsize='30'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='left' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{12028368-C5C8-4E1C-8B7F-8098C07F4129}' />
+    </worksheet>
+    <worksheet name='Total de eventos'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='12'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='12'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='12'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='v_tablero (guardian)' name='federated.1pt101f0if1vqh185q3h30j6063q' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pt101f0if1vqh185q3h30j6063q'>
+            <column-instance column='[total]' derivation='Sum' name='[sum:total:qk]' pivot='key' type='quantitative' />
+            <column caption='Total' datatype='integer' name='[total]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.1pt101f0if1vqh185q3h30j6063q].[sum:total:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontcolor='#175bb1' fontname='Arial' fontsize='30'>&lt;</run>
+                <run bold='true' fontalignment='1' fontcolor='#175bb1' fontname='Arial' fontsize='30'>[federated.1pt101f0if1vqh185q3h30j6063q].[sum:total:qk]</run>
+                <run bold='true' fontalignment='1' fontcolor='#175bb1' fontname='Arial' fontsize='30'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='left' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{BB4AC4C4-13B0-4B41-9C73-09C0AFF823F7}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='19'>Guardian Family AI - Panel de Monitoreo</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='9893' id='20' param='horz' type-v2='layout-flow' w='97858' x='1071' y='902'>
+            <zone forceUpdate='true' h='9893' id='26' type-v2='text' w='97858' x='1071' y='902'>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='26'>Guardian Family AI   /   Panel de monitoreo</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='5' />
+                <format attr='padding' value='13' />
+                <format attr='background-color' value='#113459' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone h='16799' id='9' param='horz' type-v2='layout-flow' w='97858' x='1071' y='10795'>
+            <zone h='16799' id='10' name='Total de eventos' w='32619' x='1071' y='10795'>
+              <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='5' />
+                <format attr='padding' value='9' />
+                <format attr='background-color' value='#e1edff' />
+              </zone-style>
+            </zone>
+            <zone h='16799' id='11' name='Páginas bloqueadas' w='32619' x='33690' y='10795'>
+              <layout-cache cell-count-w='1' type-h='fixed' type-w='cell' />
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='5' />
+                <format attr='padding' value='9' />
+                <format attr='background-color' value='#dff5f3' />
+              </zone-style>
+            </zone>
+            <zone h='16799' id='12' name='Alertas pendientes' w='32619' x='66309' y='10795'>
+              <layout-cache cell-count-w='1' type-h='fixed' type-w='cell' />
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='5' />
+                <format attr='padding' value='9' />
+                <format attr='background-color' value='#fff1e3' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone h='35699' id='13' param='horz' type-v2='layout-flow' w='97858' x='1071' y='27594'>
+            <zone fixed-size='728' h='35699' id='14' is-fixed='true' name='Eventos por categoría' w='93574' x='1071' y='27594'>
+              <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='5' />
+                <format attr='padding' value='9' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='35699' id='18' name='Bloqueos por equipo' w='4284' x='94645' y='27594'>
+              <layout-cache cell-count-w='2' non-cell-size-w='52' type-h='fixed' type-w='cell' />
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='5' />
+                <format attr='padding' value='9' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone h='35805' id='22' param='horz' type-v2='layout-flow' w='97858' x='1071' y='63293'>
+            <zone fixed-size='654' h='35805' id='23' is-fixed='true' name='Alertas pendientes por riesgo' w='88889' x='1071' y='63293'>
+              <layout-cache type-h='cell' type-w='cell' />
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='5' />
+                <format attr='padding' value='9' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='35805' id='25' name='Eventos por fecha' w='8969' x='89960' y='63293'>
+              <layout-cache minwidth='152' type-h='fixed' type-w='scalable' />
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='5' />
+                <format attr='padding' value='9' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+            <format attr='padding' value='0' />
+            <format attr='background-color' value='#eef3fa' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontcolor='#113459' fontname='Arial' fontsize='19'>Guardian Family AI - Panel de Monitoreo</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1500' minheight='1500' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='32' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98196' id='31' param='vert' type-v2='layout-flow' w='97858' x='1071' y='902'>
+                <zone forceUpdate='true' h='9893' id='26' type-v2='text' w='97858' x='1071' y='902'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Arial' fontsize='26'>Guardian Family AI   /   Panel de monitoreo</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#113459' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='107' h='16799' id='10' is-fixed='true' name='Total de eventos' w='32619' x='1071' y='10795'>
+                  <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#e1edff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='107' h='16799' id='11' is-fixed='true' name='Páginas bloqueadas' w='32619' x='33690' y='10795'>
+                  <layout-cache cell-count-w='1' type-h='fixed' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#dff5f3' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='107' h='16799' id='12' is-fixed='true' name='Alertas pendientes' w='32619' x='66309' y='10795'>
+                  <layout-cache cell-count-w='1' type-h='fixed' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#fff1e3' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='257' h='35699' id='14' is-fixed='true' name='Eventos por categoría' w='93574' x='1071' y='27594'>
+                  <layout-cache minwidth='180' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='257' h='35699' id='18' is-fixed='true' name='Bloqueos por equipo' w='4284' x='94645' y='27594'>
+                  <layout-cache type-h='fixed' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='259' h='35805' id='23' is-fixed='true' name='Alertas pendientes por riesgo' w='88889' x='1071' y='63293'>
+                  <layout-cache type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='259' h='35805' id='25' is-fixed='true' name='Eventos por fecha' w='8969' x='89960' y='63293'>
+                  <layout-cache minwidth='152' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+                <format attr='padding' value='0' />
+                <format attr='background-color' value='#eef3fa' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{AE83F951-58F4-446D-9262-4BE8DBE002F7}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Eventos por categoría'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1pt101f0if1vqh185q3h30j6063q].[none:categoria:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{A2C2A306-6013-4C07-B11C-99974572C9FF}' />
+    </window>
+    <window class='worksheet' name='Bloqueos por equipo'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='175'>
+            <card pane-specification-id='1' param='[federated.1pt101f0if1vqh185q3h30j6063q].[none:equipo:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1pt101f0if1vqh185q3h30j6063q].[none:equipo:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{3E3B5F55-56F5-4B6D-81F0-A43287132248}' />
+    </window>
+    <window class='worksheet' name='Alertas pendientes por riesgo'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='175'>
+            <card pane-specification-id='0' param='[federated.1pt101f0if1vqh185q3h30j6063q].[none:riesgo:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1pt101f0if1vqh185q3h30j6063q].[none:riesgo:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{69F002BC-4492-4C00-B230-04EDC58DC51E}' />
+    </window>
+    <window class='worksheet' name='Eventos por fecha'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1pt101f0if1vqh185q3h30j6063q].[yr:dia:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{A0E9BCCC-22CF-4B65-9277-2E15C0A17090}' />
+    </window>
+    <window class='worksheet' name='Total de eventos'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{F152F693-49C9-4C6A-8728-0F9B365778FE}' />
+    </window>
+    <window class='worksheet' name='Páginas bloqueadas'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{BE86D4EC-FDD9-4CF6-8408-673007E1C079}' />
+    </window>
+    <window class='worksheet' name='Alertas pendientes'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{A638D2D4-D0DC-4042-A202-CBA2F7F0006C}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Alertas pendientes'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Alertas pendientes por riesgo'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.1pt101f0if1vqh185q3h30j6063q].[none:riesgo:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Bloqueos por equipo'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.1pt101f0if1vqh185q3h30j6063q].[none:equipo:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Eventos por categoría'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Eventos por fecha'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Páginas bloqueadas'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total de eventos'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{51F65988-7BED-481E-9C8A-4CEE94B0A6E5}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Alertas pendientes' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAADYUlEQVR4nO3WP6vWdRyH8c9tQWBDUlSS1uJWTUEtBVkNDf0ZehzR0tDQYyiKmoImoZYG
+      I8lNCVoikojCwPAEZUuaiCV6/PNrCASRsx25w+v1Gj/Te7n4flfLsiwDUTvWPQDWSQCkCYA0
+      AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMA
+      aQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAm
+      ANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIg
+      TQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIE
+      QJoASBMAaQIgTQCkCYA0AZAmANIEwLZZlmU2Dn865zZ+vn678Ocf88vBj+fcyeNrXLY1AbAt
+      lmWZk4cOzLH335qzJ36YmZmLZ0/Pkddfmt+Ofj5H3nh5zhw/tuaVNxMA2+K7d96c4wfeveF2
+      6usv5+rmpdn/3sHZte/x+fXwJ2tatzUBsC0eeOKZee6DQ7Paccf129+nNuaue+6dmdXsfHDP
+      nD+1sb6BW7hz3QO4PTzy/Gtz+cL5G27XrmzOrFazWq1mVjvm2uXNNa3bmheAW2bn/Xvmyj/n
+      Z1mW2Tz319y9++F1T7qJALhlHnr6xbly8cJ8/+Hbc/rHb2bv/lfXPekmq2VZlnWP4PZw9fKl
+      OfHZR7P7qRdm175HZ1mWOfPTt/P7V1/MfY89OXuffeW/79D/iABI8wUiTQCkCYA0AZAmANIE
+      QJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCk
+      CYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoA
+      SBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0
+      AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMA
+      aQIg7V9n33CshrzFWAAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      /wPPBVBLaxzsBQAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Eventos por categoría' width='192'>
+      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
+      JCU4tvF5AAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>

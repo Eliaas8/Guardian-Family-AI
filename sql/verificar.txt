@@ -1,0 +1,9 @@
+USE guardian;
+SHOW TABLES;
+SHOW PROCEDURE STATUS WHERE Db='guardian';
+SHOW CREATE TABLE eventos;
+SELECT * FROM v_detalle ORDER BY id DESC LIMIT 5;
+SELECT * FROM v_tablero ORDER BY dia DESC;
+SELECT SUM(total),SUM(bloqueos),SUM(pendientes) FROM v_tablero;
+SELECT COUNT(*) AS sin_alerta FROM eventos e LEFT JOIN alertas a ON a.evento_id=e.id WHERE a.evento_id IS NULL;
+SELECT origen,COUNT(*) FROM eventos GROUP BY origen;

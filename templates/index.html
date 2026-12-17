@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guardian Family AI · Tutor</title>
+<link rel="stylesheet" href="/static/estilo.css">
+<header><div><strong>Guardian Family AI</strong> &nbsp; / &nbsp; Panel del tutor</div><small>Laboratorio local · Simulación</small></header>
+<main>
+<form id="login"><h1>Acceso del tutor</h1>
+<label>Clave local <input type="password" required id="clave" autocomplete="off"></label>
+<button>Entrar</button></form>
+<p id="aviso" role="status"></p>
+<div id="panel" hidden>
+<nav><a href="#actividad">Eventos</a><a href="#pendientes">Alertas</a><a href="#politicas">Reglas</a>
+<button id="actualizar">Actualizar</button><button onclick="location.reload()">Salir</button></nav>
+<h1 id="titulo"></h1><div id="cifras"></div>
+<section><h2>Simular una visita</h2>
+<p>Solo se evalúan ejemplos ficticios. Ninguna página se abre ni se bloquea en tu navegador.</p>
+<form id="visita"><label>Equipo y perfil<select id="persona"></select></label>
+<label>Dominio<select id="sitio">{% for sitio in sitios %}<option>{{ sitio }}.test</option>{% endfor %}</select></label>
+<button>Evaluar</button></form><p id="resultado" role="status"></p></section>
+<section id="pendientes"><h2>Alertas pendientes</h2><div id="alertas"></div></section>
+<section id="actividad"><h2>Últimos 100 eventos riesgosos</h2><div id="eventos"></div></section>
+<section id="politicas"><h2>Reglas por perfil</h2><p>Sin regla específica, un riesgo genera una advertencia de nivel medio.</p>
+<form id="editor"><label>Perfil<select id="perfil"></select></label>
+<label>Categoría<select id="categoria"><option>apuestas</option><option>phishing</option><option>estafa</option><option>adultos</option></select></label>
+<label>Riesgo<select id="riesgo"><option>alto</option><option>medio</option></select></label>
+<label>Acción<select id="accion"><option>bloquear</option><option>advertir</option></select></label>
+<button id="guardar">Crear regla</button><button type="reset">Cancelar</button></form>
+<p id="mensaje"></p><div id="reglas"></div></section></div>
+</main><script src="/static/panel.js"></script></html>
